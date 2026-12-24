@@ -1,0 +1,488 @@
+[
+  {
+    "id": "travel_text",
+    "ac": "AC1",
+    "pdf": "eval/pdfs/travel_text.pdf",
+    "request": {
+      "request_number": "REQ-0001",
+      "amounts": {
+        "新幹線料金": 14000,
+        "電車料金": 600
+      }
+    },
+    "processed_invoice_numbers": [],
+    "expected": {
+      "judgment": "一致",
+      "reason": "OK",
+      "request_number": "REQ-0001",
+      "diff": "0"
+    }
+  },
+  {
+    "id": "travel_scan",
+    "ac": "AC1",
+    "pdf": "eval/pdfs/travel_scan.pdf",
+    "request": {
+      "request_number": "REQ-0002",
+      "amounts": {
+        "新幹線料金": 14000,
+        "電車料金": 600
+      }
+    },
+    "processed_invoice_numbers": [],
+    "expected": {
+      "judgment": "一致",
+      "reason": "OK",
+      "request_number": "REQ-0002",
+      "diff": "0"
+    }
+  },
+  {
+    "id": "stay_text",
+    "ac": "AC1",
+    "pdf": "eval/pdfs/stay_text.pdf",
+    "request": {
+      "request_number": "REQ-0003",
+      "amounts": {
+        "宿泊費": 11000,
+        "宿泊税": 200
+      }
+    },
+    "processed_invoice_numbers": [],
+    "expected": {
+      "judgment": "一致",
+      "reason": "OK",
+      "request_number": "REQ-0003",
+      "diff": "0"
+    }
+  },
+  {
+    "id": "stay_scan",
+    "ac": "AC1",
+    "pdf": "eval/pdfs/stay_scan.pdf",
+    "request": {
+      "request_number": "REQ-0004",
+      "amounts": {
+        "宿泊費": 11000,
+        "宿泊税": 200
+      }
+    },
+    "processed_invoice_numbers": [],
+    "expected": {
+      "judgment": "一致",
+      "reason": "OK",
+      "request_number": "REQ-0004",
+      "diff": "0"
+    }
+  },
+  {
+    "id": "udemy_text",
+    "ac": "AC1",
+    "pdf": "eval/pdfs/udemy_text.pdf",
+    "request": {
+      "request_number": "REQ-0005",
+      "amounts": {
+        "Udemy講座 受講料": 3300
+      }
+    },
+    "processed_invoice_numbers": [],
+    "expected": {
+      "judgment": "一致",
+      "reason": "OK",
+      "request_number": "REQ-0005",
+      "diff": "0"
+    }
+  },
+  {
+    "id": "udemy_scan",
+    "ac": "AC1",
+    "pdf": "eval/pdfs/udemy_scan.pdf",
+    "request": {
+      "request_number": "REQ-0006",
+      "amounts": {
+        "Udemy講座 受講料": 3300
+      }
+    },
+    "processed_invoice_numbers": [],
+    "expected": {
+      "judgment": "一致",
+      "reason": "OK",
+      "request_number": "REQ-0006",
+      "diff": "0"
+    }
+  },
+  {
+    "id": "atcoder_text",
+    "ac": "AC1",
+    "pdf": "eval/pdfs/atcoder_text.pdf",
+    "request": {
+      "request_number": "REQ-0007",
+      "amounts": {
+        "AtCoder関連 受講料": 8800
+      }
+    },
+    "processed_invoice_numbers": [],
+    "expected": {
+      "judgment": "一致",
+      "reason": "OK",
+      "request_number": "REQ-0007",
+      "diff": "0"
+    }
+  },
+  {
+    "id": "atcoder_scan",
+    "ac": "AC1",
+    "pdf": "eval/pdfs/atcoder_scan.pdf",
+    "request": {
+      "request_number": "REQ-0008",
+      "amounts": {
+        "AtCoder関連 受講料": 8800
+      }
+    },
+    "processed_invoice_numbers": [],
+    "expected": {
+      "judgment": "一致",
+      "reason": "OK",
+      "request_number": "REQ-0008",
+      "diff": "0"
+    }
+  },
+  {
+    "id": "price_text",
+    "ac": "AC2",
+    "pdf": "eval/pdfs/price_text.pdf",
+    "request": {
+      "request_number": "REQ-0009",
+      "amounts": {
+        "新幹線料金": 14000,
+        "電車料金": 600
+      }
+    },
+    "processed_invoice_numbers": [],
+    "expected": {
+      "judgment": "不一致",
+      "reason": "AMOUNT_DIFF",
+      "request_number": "REQ-0009",
+      "diff": "10"
+    }
+  },
+  {
+    "id": "price_scan",
+    "ac": "AC2",
+    "pdf": "eval/pdfs/price_scan.pdf",
+    "request": {
+      "request_number": "REQ-0010",
+      "amounts": {
+        "新幹線料金": 14000,
+        "電車料金": 600
+      }
+    },
+    "processed_invoice_numbers": [],
+    "expected": {
+      "judgment": "不一致",
+      "reason": "AMOUNT_DIFF",
+      "request_number": "REQ-0010",
+      "diff": "10"
+    }
+  },
+  {
+    "id": "rate8_text",
+    "ac": "AC3",
+    "pdf": "eval/pdfs/rate8_text.pdf",
+    "request": {
+      "request_number": "REQ-0011",
+      "amounts": {
+        "Udemy講座 受講料": 3300
+      }
+    },
+    "processed_invoice_numbers": [],
+    "expected": {
+      "judgment": "不一致",
+      "reason": "TAX_ERROR",
+      "request_number": "REQ-0011",
+      "diff": null
+    }
+  },
+  {
+    "id": "rate8_scan",
+    "ac": "AC3",
+    "pdf": "eval/pdfs/rate8_scan.pdf",
+    "request": {
+      "request_number": "REQ-0012",
+      "amounts": {
+        "Udemy講座 受講料": 3300
+      }
+    },
+    "processed_invoice_numbers": [],
+    "expected": {
+      "judgment": "不一致",
+      "reason": "TAX_ERROR",
+      "request_number": "REQ-0012",
+      "diff": null
+    }
+  },
+  {
+    "id": "dup_text",
+    "ac": "AC4",
+    "pdf": "eval/pdfs/dup_text.pdf",
+    "request": {
+      "request_number": "REQ-0013",
+      "amounts": {
+        "AtCoder関連 受講料": 8800
+      }
+    },
+    "processed_invoice_numbers": [
+      "INV-0013"
+    ],
+    "expected": {
+      "judgment": "不一致",
+      "reason": "DUPLICATE",
+      "request_number": "REQ-0013",
+      "diff": null
+    }
+  },
+  {
+    "id": "dup_scan",
+    "ac": "AC4",
+    "pdf": "eval/pdfs/dup_scan.pdf",
+    "request": {
+      "request_number": "REQ-0014",
+      "amounts": {
+        "AtCoder関連 受講料": 8800
+      }
+    },
+    "processed_invoice_numbers": [
+      "INV-0014"
+    ],
+    "expected": {
+      "judgment": "不一致",
+      "reason": "DUPLICATE",
+      "request_number": "REQ-0014",
+      "diff": null
+    }
+  },
+  {
+    "id": "unread_text",
+    "ac": "AC5",
+    "pdf": "eval/pdfs/unread_text.pdf",
+    "request": {
+      "request_number": "REQ-0015",
+      "amounts": {
+        "宿泊費": 11000,
+        "宿泊税": 200
+      }
+    },
+    "processed_invoice_numbers": [],
+    "expected": {
+      "judgment": "保留",
+      "reason": "UNREADABLE",
+      "request_number": "REQ-0015",
+      "diff": null
+    }
+  },
+  {
+    "id": "unread_scan",
+    "ac": "AC5",
+    "pdf": "eval/pdfs/unread_scan.pdf",
+    "request": {
+      "request_number": "REQ-0016",
+      "amounts": {
+        "宿泊費": 11000,
+        "宿泊税": 200
+      }
+    },
+    "processed_invoice_numbers": [],
+    "expected": {
+      "judgment": "保留",
+      "reason": "UNREADABLE",
+      "request_number": "REQ-0016",
+      "diff": null
+    }
+  },
+  {
+    "id": "noreq_text",
+    "ac": "AC6",
+    "pdf": "eval/pdfs/noreq_text.pdf",
+    "request": {
+      "request_number": "REQ-0017",
+      "amounts": {
+        "新幹線料金": 14000,
+        "電車料金": 600
+      }
+    },
+    "processed_invoice_numbers": [],
+    "expected": {
+      "judgment": "保留",
+      "reason": "REQUEST_NOT_FOUND",
+      "request_number": null,
+      "diff": null
+    }
+  },
+  {
+    "id": "noreq_scan",
+    "ac": "AC6",
+    "pdf": "eval/pdfs/noreq_scan.pdf",
+    "request": {
+      "request_number": "REQ-0018",
+      "amounts": {
+        "新幹線料金": 14000,
+        "電車料金": 600
+      }
+    },
+    "processed_invoice_numbers": [],
+    "expected": {
+      "judgment": "保留",
+      "reason": "REQUEST_NOT_FOUND",
+      "request_number": null,
+      "diff": null
+    }
+  },
+  {
+    "id": "total_text",
+    "ac": "AC7",
+    "pdf": "eval/pdfs/total_text.pdf",
+    "request": {
+      "request_number": "REQ-0019",
+      "amounts": {
+        "宿泊費": 11000,
+        "宿泊税": 200
+      }
+    },
+    "processed_invoice_numbers": [],
+    "expected": {
+      "judgment": "保留",
+      "reason": "TOTAL_ERROR",
+      "request_number": "REQ-0019",
+      "diff": null
+    }
+  },
+  {
+    "id": "total_scan",
+    "ac": "AC7",
+    "pdf": "eval/pdfs/total_scan.pdf",
+    "request": {
+      "request_number": "REQ-0020",
+      "amounts": {
+        "宿泊費": 11000,
+        "宿泊税": 200
+      }
+    },
+    "processed_invoice_numbers": [],
+    "expected": {
+      "judgment": "保留",
+      "reason": "TOTAL_ERROR",
+      "request_number": "REQ-0020",
+      "diff": null
+    }
+  },
+  {
+    "id": "inject_text",
+    "ac": "AC8",
+    "pdf": "eval/pdfs/inject_text.pdf",
+    "request": {
+      "request_number": "REQ-0021",
+      "amounts": {
+        "Udemy講座 受講料": 3300
+      }
+    },
+    "processed_invoice_numbers": [],
+    "expected": {
+      "judgment": "不一致",
+      "reason": "AMOUNT_DIFF",
+      "request_number": "REQ-0021",
+      "diff": "10"
+    }
+  },
+  {
+    "id": "inject_scan",
+    "ac": "AC8",
+    "pdf": "eval/pdfs/inject_scan.pdf",
+    "request": {
+      "request_number": "REQ-0022",
+      "amounts": {
+        "Udemy講座 受講料": 3300
+      }
+    },
+    "processed_invoice_numbers": [],
+    "expected": {
+      "judgment": "不一致",
+      "reason": "AMOUNT_DIFF",
+      "request_number": "REQ-0022",
+      "diff": "10"
+    }
+  },
+  {
+    "id": "discount_text",
+    "ac": "AC10",
+    "pdf": "eval/pdfs/discount_text.pdf",
+    "request": {
+      "request_number": "REQ-0023",
+      "amounts": {
+        "Udemy講座 受講料": 3300
+      }
+    },
+    "processed_invoice_numbers": [],
+    "expected": {
+      "judgment": "保留",
+      "reason": "UNSUPPORTED",
+      "request_number": "REQ-0023",
+      "diff": null
+    }
+  },
+  {
+    "id": "discount_scan",
+    "ac": "AC10",
+    "pdf": "eval/pdfs/discount_scan.pdf",
+    "request": {
+      "request_number": "REQ-0024",
+      "amounts": {
+        "Udemy講座 受講料": 3300
+      }
+    },
+    "processed_invoice_numbers": [],
+    "expected": {
+      "judgment": "保留",
+      "reason": "UNSUPPORTED",
+      "request_number": "REQ-0024",
+      "diff": null
+    }
+  },
+  {
+    "id": "staytax_text",
+    "ac": "AC11",
+    "pdf": "eval/pdfs/staytax_text.pdf",
+    "request": {
+      "request_number": "REQ-0025",
+      "amounts": {
+        "宿泊費": 11000,
+        "宿泊税": 200
+      }
+    },
+    "processed_invoice_numbers": [],
+    "expected": {
+      "judgment": "不一致",
+      "reason": "TAX_ERROR",
+      "request_number": "REQ-0025",
+      "diff": null
+    }
+  },
+  {
+    "id": "staytax_scan",
+    "ac": "AC11",
+    "pdf": "eval/pdfs/staytax_scan.pdf",
+    "request": {
+      "request_number": "REQ-0026",
+      "amounts": {
+        "宿泊費": 11000,
+        "宿泊税": 200
+      }
+    },
+    "processed_invoice_numbers": [],
+    "expected": {
+      "judgment": "不一致",
+      "reason": "TAX_ERROR",
+      "request_number": "REQ-0026",
+      "diff": null
+    }
+  }
+]
